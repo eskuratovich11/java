@@ -1,0 +1,5 @@
+russia
+table
+boot
+man
+top
